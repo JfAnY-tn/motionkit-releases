@@ -1,5 +1,30 @@
 [
   {
+    "tag_name": "v1.1.0",
+    "prerelease": true,
+    "body": "帧集现有 102 款动效，其中太极 80 款。新增 4 款动作分析和 4 款武侠国风包装。\n\n- 劲路传递可拖动六个节点。另有双手云轨、步位落点和转腰角度。\n- 折扇、花窗两款转场适合叠放在剪切点。新增「孤舟听雨」和「青锋出鞘」题字。\n- 桌面版启动时检查更新，偏好设置可手动检查、关闭启动检查或取消接收测试版。下载需要你确认。\n\n## 下载与升级\n\nv1.0.0 用户请先手动下载并升级一次。退出旧版后完整解压新版，保留文档或文稿下的 MotionKit 数据目录。\n\n- Windows 10 / 11 x64 请解压后打开 MotionKit.exe。当前测试版未做发布者签名。\n- macOS 13 及以上请按芯片选择 Apple Silicon 或 Intel 版，解压后将 MotionKit.app 拖到「应用程序」。Mac 版未经真机验证，尚无 Apple Developer ID 签名和公证，系统可能阻止打开。\n\n可使用 manifest.json 核对文件大小和 SHA-256。GitHub 自动生成的 Source code 压缩包仅包含下载说明和备用清单。\n",
+    "assets": [
+      {
+        "name": "MotionKit-1.1.0-macOS-Apple-Silicon.zip",
+        "size": 145228410,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-macOS-Apple-Silicon.zip"
+      },
+      {
+        "name": "MotionKit-1.1.0-macOS-Intel.zip",
+        "size": 156288302,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-macOS-Intel.zip"
+      },
+      {
+        "name": "MotionKit-1.1.0-Windows-x64.zip",
+        "size": 193319117,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-Windows-x64.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.0.0",
     "prerelease": true,
     "body": "# 帧集 MotionKit 1.0.0 测试版\n\n为短视频、知识科普和太极课程制作动效。内置 94 款模板，其中有 72 款太极动效。可离线修改文案、切换字体、调整画幅、保存预设，并导出透明 MOV、MP4 和 PNG 序列。\n\n## 选择下载包\n\n| 电脑 | 文件 | 使用方式 |\n| --- | --- | --- |\n| Windows 10 / 11 x64 | `MotionKit-1.0.0-Windows-x64.zip` | 完整解压后，打开 MotionKit 文件夹中的 MotionKit.exe |\n| Mac M 系列芯片 | `MotionKit-1.0.0-macOS-Apple-Silicon.zip` | macOS 13 及以上，解压后将 MotionKit.app 拖到「应用程序」 |\n| Mac Intel 处理器 | `MotionKit-1.0.0-macOS-Intel.zip` | macOS 13 及以上，解压后将 MotionKit.app 拖到「应用程序」 |\n\nMac 可在苹果菜单的「关于本机」中查看芯片。请下载对应系统的 ZIP，GitHub 自动生成的 Source code 不包含应用程序。无需单独安装 Node.js 或 FFmpeg。\n\n## 测试范围\n\n- Windows 版已测试启动、MOV 和 MP4 导出与预览生成，尚无发布者签名。\n- Mac 版已核对程序架构、包结构与依赖，尚未在 Mac 真机验证。未使用 Apple Developer ID 签名和公证，系统可能阻止打开。\n- 桌面版将个人设置、预设和导出文件保存在本机文档或文稿目录的 MotionKit 文件夹中。升级前建议备份此文件夹。\n- `manifest.json` 提供三个软件包的字节数和 SHA-256 校验值。\n\n## 第三方组件\n\n随包附有 Electron、Chromium、Lottie 和 FFmpeg 的许可说明。FFmpeg 作为独立程序调用。参见 [FFmpeg 静态构建与发行文件](https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1)、[构建脚本与来源](https://github.com/eugeneware/ffmpeg-static/tree/master/packages/ffmpeg-static) 和 [FFmpeg 源码](https://github.com/FFmpeg/FFmpeg/tree/n6.1.1)。\n",
