@@ -1,5 +1,33 @@
 [
   {
+    "tag_name": "v1.5.0",
+    "prerelease": true,
+    "body": "帧集 1.5.0 测试版\n\n- 9 个分类共 350 款动效。新增 8 款精制包装，涵盖纪录片、产品发布、杂志排版和三维数据展示，另有 1 款重点字幕。\n- 「试文案」根据文案推荐动效。「字幕智能包装」导入 SRT 后可以检查和修改重点词。\n- 「智能拉片」在本机识别镜头，保存分镜草稿，导出 EDL 标记、分镜字幕和表格。\n- 「个人素材库」集中管理常用素材。「达芬奇 MOV」可直接导出透明素材。\n- 从本版起，后续版本提供校验信息时，可选择「更新并重启」。请先保存工作并等待导出完成。\n\n## 选择下载包\n\n请在下方 Assets 中选择一个 ZIP。GitHub 自动生成的 Source code 压缩包不含软件。文件大小及 SHA-256 校验值见 manifest.json。\n\n- Windows 10 / 11 x64 选 Windows-x64，完整解压后打开 MotionKit.exe。\n- macOS 13 及以上，Apple 芯片选 macOS-Apple-Silicon，Intel 芯片选 macOS-Intel。解压后将 MotionKit.app 拖入「应用程序」。\n\n## 安装与升级\n\n1.1.0 至 1.4.0 用户可在偏好设置中开启「包含公开测试版」并检查更新，1.0.0 用户请直接下载。升级至本版仍需手动解压。请退出旧版，将新版解压到新目录，保留「文档」或「文稿」下的 MotionKit 资料库和自选导出目录。\n\nWindows 包已通过隔离启动、账号、更新检查、有声导出与回放测试，尚未进行发布者签名。两个 Mac 包已核验文件完整性和架构，未经 Mac 真机验证，尚无 Apple Developer ID 签名和公证。系统可能阻止打开。\n",
+    "assets": [
+      {
+        "name": "MotionKit-1.5.0-macOS-Apple-Silicon.zip",
+        "size": 145491282,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.5.0/MotionKit-1.5.0-macOS-Apple-Silicon.zip",
+        "digest": "sha256:26c7f90d75d42f6c48143d9234e5b9eee6d7193d7626e671ec2a95d9c9ecf1d7"
+      },
+      {
+        "name": "MotionKit-1.5.0-macOS-Intel.zip",
+        "size": 156551174,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.5.0/MotionKit-1.5.0-macOS-Intel.zip",
+        "digest": "sha256:e1ebeaa1984af30f0d03cbfcfbec88e10028cbc210b917b82cff0036622b0ebc"
+      },
+      {
+        "name": "MotionKit-1.5.0-Windows-x64.zip",
+        "size": 193581548,
+        "state": "uploaded",
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.5.0/MotionKit-1.5.0-Windows-x64.zip",
+        "digest": "sha256:18f8a43f095a6cda86e418bb1f4a8b23a6cb0142155edfbce8622284da418d98"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.4.0",
     "prerelease": true,
     "body": "帧集 1.4.0 测试版\n\n- 9 个分类共 341 款动效。太极课程、太极短视频和人文科普分开筛选。\n- 可以用同一帧实拍对比六款叠字，分别调整入场、停留和出场。\n- 新增批量生成、混合导出队列、SRT 对时合成和导出记录回改。\n- MOV 与 MP4 可选音效，支持试听、调节音量和导入短音效。默认静音，透明 MOV 保留 Alpha 通道。\n- 支持选择导出位置。本机账号仅用于测试，游客可继续使用，不提供跨设备同步。\n\n## 选择下载包\n\n请在下方 Assets 中选择一个 ZIP 文件。GitHub 自动生成的 Source code 压缩包不含软件。\n\n- Windows 10 / 11 x64 选 Windows-x64，完整解压后打开 MotionKit.exe。\n- Apple 芯片 Mac 选 macOS-Apple-Silicon，Intel Mac 选 macOS-Intel。支持 macOS 13 及以上，解压后将 MotionKit.app 拖入「应用程序」。\n- 文件大小与 SHA-256 校验值见 manifest.json。\n\n## 安装与升级\n\n先退出旧版，将新版解压到新目录。请保留「文档」或「文稿」下的 MotionKit 资料库及自选导出目录。1.1.0 用户可在偏好设置里勾选「包含公开测试版」后手动检查更新。1.0.0 用户需手动下载。\n\nWindows 包已完成隔离启动、账号、更新、带音效导出与回放测试，尚未进行发布者签名。两个 Mac 包已检查文件完整性与架构，未经 Mac 真机验证，尚无 Apple Developer ID 签名和公证。系统可能阻止打开。\n",
@@ -8,19 +36,22 @@
         "name": "MotionKit-1.4.0-macOS-Apple-Silicon.zip",
         "size": 145447508,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.4.0/MotionKit-1.4.0-macOS-Apple-Silicon.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.4.0/MotionKit-1.4.0-macOS-Apple-Silicon.zip",
+        "digest": "sha256:416233f752e891c91f6e94dcdc1ea8200fc56e99baf28a20511da01a074bb281"
       },
       {
         "name": "MotionKit-1.4.0-macOS-Intel.zip",
         "size": 156507400,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.4.0/MotionKit-1.4.0-macOS-Intel.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.4.0/MotionKit-1.4.0-macOS-Intel.zip",
+        "digest": "sha256:0ac72ed6363a73811f06d32d4d01daf40d9a4835b3c1f0a5c34197ff1c5fd84c"
       },
       {
         "name": "MotionKit-1.4.0-Windows-x64.zip",
         "size": 193537932,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.4.0/MotionKit-1.4.0-Windows-x64.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.4.0/MotionKit-1.4.0-Windows-x64.zip",
+        "digest": "sha256:5b1a57c4c1350e1fae6ec3b72140e360fa38efe7900947bdf908bc81dc2fdb70"
       }
     ]
   },
@@ -33,19 +64,22 @@
         "name": "MotionKit-1.1.0-macOS-Apple-Silicon.zip",
         "size": 145228410,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-macOS-Apple-Silicon.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-macOS-Apple-Silicon.zip",
+        "digest": "sha256:67f023fc7d683e567282b9fdb03f5f727ebe33c745568c5ad1c515bd4912749b"
       },
       {
         "name": "MotionKit-1.1.0-macOS-Intel.zip",
         "size": 156288302,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-macOS-Intel.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-macOS-Intel.zip",
+        "digest": "sha256:176228677044d6548ffefe7beba19506171e8e69a2c843af2183f6495f4bc414"
       },
       {
         "name": "MotionKit-1.1.0-Windows-x64.zip",
         "size": 193319117,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-Windows-x64.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.1.0/MotionKit-1.1.0-Windows-x64.zip",
+        "digest": "sha256:cc1e0a8efcc225d51f1f8ca42ee53d15193ebd9b6eb52e3eff93ba04f2da005e"
       }
     ]
   },
@@ -58,19 +92,22 @@
         "name": "MotionKit-1.0.0-macOS-Apple-Silicon.zip",
         "size": 145218532,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.0.0/MotionKit-1.0.0-macOS-Apple-Silicon.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.0.0/MotionKit-1.0.0-macOS-Apple-Silicon.zip",
+        "digest": "sha256:2da8ab76b1d45c81c603a6c800dc17387808ca17882c430c3684bbf5d79827c5"
       },
       {
         "name": "MotionKit-1.0.0-macOS-Intel.zip",
         "size": 156278424,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.0.0/MotionKit-1.0.0-macOS-Intel.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.0.0/MotionKit-1.0.0-macOS-Intel.zip",
+        "digest": "sha256:44a2446c87a3052c9d3ddfa0f0fda8512a90548fa88c9bb742555ab2ca3a1aac"
       },
       {
         "name": "MotionKit-1.0.0-Windows-x64.zip",
         "size": 193309271,
         "state": "uploaded",
-        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.0.0/MotionKit-1.0.0-Windows-x64.zip"
+        "browser_download_url": "https://github.com/JfAnY-tn/motionkit-releases/releases/download/v1.0.0/MotionKit-1.0.0-Windows-x64.zip",
+        "digest": "sha256:b67880e46443a10f5a1ed6985a1aa13f76d9a1facaf3775c484cda83ea95a2bd"
       }
     ]
   }
